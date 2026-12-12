@@ -33,7 +33,7 @@ permalink: "/resume"
 <br />
 </div>
 <br>
-*Last updated: **Oct 2026** — Updated section(s): **RECOGNISED ACHIEVEMENTS***
+*Last updated: **Dec 2026** — Updated section(s): **CONTINUOUS LEARNING***
 
 ## TABLE OF CONTENTS
 
@@ -411,6 +411,8 @@ April 2011 – June 2011 \| **[Master Builders Association of NSW, Sydney](http:
 
 ### CONTINUOUS LEARNING
 
+- October 2026 \| [AI Security Fundamentals](https://learn.microsoft.com/en-us/training/paths/ai-security-fundamentals/)
+- October 2026 \| [AI Security Controls](https://learn.microsoft.com/en-us/training/modules/ai-security-controls/)
 - March 2025 \| [Certified Kubernetes Application Developer (CKAD) Study Guide, 2nd Edition By Benjamin Muschko](https://learning.oreilly.com/library/view/certified-kubernetes-application/9781098152857/)
 - February 2024 \| [Udemy AWS Amazon Bedrock & Generative AI - Beginner to Advanced](https://cba.udemy.com/course/amazon-bedrock-aws-generative-ai-beginner-to-advanced/learn/lecture/41650890#overview)
 - October 2022 \| Udemy Ultimate AWS Certified Developer Associate 2022 - NEW!
